@@ -57,7 +57,7 @@
                 </ul>
             </div>
 
-            <div class="footer-column contact-info">
+            <div class="footer-column contact-information">
                 <h3>Thông Tin Liên Hệ</h3>
                 <p>0778 000 878</p>
                 <p>bxgangter@gmail.com</p>
